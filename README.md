@@ -51,7 +51,7 @@ price-project/
 │   └── processed/         # результаты объединения и очистки
 ├── src/                   # код (аналог src/main/java)
 │   ├── check_env.py
-│   ├── 01_load_merge.py
+│   ├── merge_load_Olist.py
 │   ├── 02_descriptive.py
 │   ├── 03_hypotheses.py
 │   ├── 04_correlation_vif.py
@@ -113,11 +113,11 @@ python src/build_report.py         # сборка reports/report.docx
 - **Отчёт:** раздел 3 (обзор датасетов), черновик введения (актуальность, цель, задачи).
 - **Git:** коммит `docs: dataset review and selection`, тег `step-1`.
 
-### Шаг 2. Загрузка и объединение таблиц — `[ ]`
+### Шаг 2. Загрузка и объединение таблиц — `[~]`
 - Загрузить данные в `DataFrame`.
 - Объединить таблицы (`merge`, аналог SQL `JOIN`), проверить, что не потеряли и не размножили строки.
 - Обработать пропуски, дубликаты, типы, явные выбросы.
-- Сохранить результат в `data/processed/` (формат Parquet).
+- Сохранить объединённую таблицу Olist в `data/processed/olist/merged_data.csv`, очищенные таблицы — в `data/processed/*.parquet`.
 - **Результат:** чистые итоговые таблицы, описание пайплайна для раздела 5.
 - **Отчёт:** раздел 5 (методология: объединение таблиц, очистка, схема пайплайна).
 - **Git:** коммит `feat: load, merge and clean data`, затем отдельный `docs: methodology section`.

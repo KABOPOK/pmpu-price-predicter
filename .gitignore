@@ -4,4 +4,6 @@ __pycache__/
 .idea/
 data/raw/
 *.parquet
+data/processed/**/merged_data.csv
+data/processed/**/clean_data.csv
 .DS_Store
