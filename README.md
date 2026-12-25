@@ -44,6 +44,7 @@
 ```
 price-project/
 ├── README.md              # этот файл (план и статус)
+├── price_project.ipynb    # сводный ноутбук по всем шагам
 ├── requirements.txt       # зависимости (аналог pom.xml)
 ├── .gitignore             # что не коммитим (.venv, data/raw, __pycache__)
 ├── data/
